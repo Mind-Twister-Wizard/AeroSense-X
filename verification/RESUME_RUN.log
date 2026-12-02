@@ -1,0 +1,5 @@
+AeroSense-X v1.1 | smoke cpu | 2.10.0+cpu
+STAGE 1/3: seed 17, frozen forecasting model and offline policy training
+STAGE 2/3: seed 17, Beijing retrospective diagnostic
+STAGE 3/3: external geographically independent zero-shot validation
+COMPLETE: [build directory]

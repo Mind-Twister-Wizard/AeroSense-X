@@ -1,0 +1,53 @@
+{
+  "frozen": true,
+  "seed_checkpoints": {
+    "17": {
+      "full": "4ef492f1e469c963a2f38d2d9837202caa7552cf210d61b8b17ceb3cde918995",
+      "no_rank": "d204009a51f3461c157b72ddaae7146dce61016d069ca2409b009d947f0513b6",
+      "no_context": "453a87657cedf433d36f86a75e97bb52a77d4cc244ca4f571a3c16a1939abd76",
+      "no_sequential": "60479dc7ee4f247256fdb6a4e4c6ec214d23fdeb86f96532a185a5b91dd60cd2",
+      "peak_long": "0c6c6156d048acb99cbb33b77f2e9f350738a397a68140cb14a0eee3a1b83869",
+      "DiffusionGRU-custom": "83afb297d9062b3f9ac2553a8787e6cca1313769d08e8cec499f0b7c77784026",
+      "STGCN-adapted": "121e3dd79217baae55d3083a3e2e1e7f7a64c7048995949ad3f04afccb2b7c9f"
+    },
+    "42": {
+      "full": "186e6c0149568cbb24265294f698d0ac8ad1a484ff3bf8f0660a6c4becd6d9d2",
+      "no_rank": "d0a2cb950383be57157f64016cc611ebb4f5ece7f1891465d4091add07edda7c",
+      "no_context": "c23cbae8c4fc29d9253789a367f1e30d5c54774ed526a76fe44a89a61c3d76df",
+      "no_sequential": "b0c6abd87e481ea6aeb8f68560653dd1b26375c390c7d4a3af222aff0f0d4db7",
+      "peak_long": "9ee2d1b9fc347f2b6997e3adaa436fde26918895714bf9ef6bc52bea0d1a38e9",
+      "DiffusionGRU-custom": "f75c4645754748c0f28ca4787d259f067794c68ebab076c5da1e6d658c151031",
+      "STGCN-adapted": "1538bf8e0026d19648e3ce2e4279104141dbfcf38659a882b8f6a4f7d16af69b"
+    },
+    "73": {
+      "full": "dde3e01962343c1ec65d9ef470b46d6a6ad727405102c605a8299ecbe2edb5da",
+      "no_rank": "29f5233db8ac7936b81d179b0cdaefdf5a5e1cfcef73f0240ded3612d6a16493",
+      "no_context": "281e1aa99c7187d65e6644ebdde67651592a87935bbe2b7ee2fa72ccf12f612f",
+      "no_sequential": "9c706e192a0a39c54bd33b72bb201b4860fc0cc1397dae7b80f0c83184aa1a26",
+      "peak_long": "d5636407a45318e01666a6387090c4ef5a226966e579635da03139e1d314ba30",
+      "DiffusionGRU-custom": "4f0d862437e31c9713d56eaf8d8f7f01e1177a09c328ef491193743030d8fbe4",
+      "STGCN-adapted": "4e1ff209461b727e1dea89408547ec7c7675f14034f086b506a66623c97c390b"
+    }
+  },
+  "calibration": {
+    "17": [
+      0.1361846923828125,
+      0.16078948974609375,
+      1.6283111572265625,
+      3.201171875
+    ],
+    "42": [
+      1.5963516235351562,
+      0.186981201171875,
+      1.8324737548828125,
+      6.230289459228516
+    ],
+    "73": [
+      0.0,
+      0.0,
+      1.613616943359375,
+      4.54339599609375
+    ]
+  },
+  "selection": "Fixed full model with ranking and context; stopping at predicted gain > 0; epoch chosen by original validation objective only; no test tuning."
+}

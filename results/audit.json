@@ -1,0 +1,8 @@
+{
+  "completed_cases": 123,
+  "policy_window_records": 2435796,
+  "budget_violations": 0,
+  "negative_regret_beyond_tolerance": 0,
+  "profile": "real",
+  "complete": true
+}

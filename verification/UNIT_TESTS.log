@@ -1,0 +1,21 @@
+test_baseline_shapes (test_invariants.Invariants.test_baseline_shapes) ... ok
+test_budget_and_permanent_outage (test_invariants.Invariants.test_budget_and_permanent_outage) ... ok
+test_mask_invariance (test_invariants.Invariants.test_mask_invariance) ... ok
+test_nested_zip_parser (test_invariants.Invariants.test_nested_zip_parser) ... ok
+test_partitions (test_invariants.Invariants.test_partitions) ... ok
+test_zero_budget (test_invariants.Invariants.test_zero_budget) ... ok
+test_all_real_checkpoint_imports (test_v11.UpgradeTests.test_all_real_checkpoint_imports) ... ok
+test_bootstrap_known_difference (test_v11.UpgradeTests.test_bootstrap_known_difference) ... ok
+test_exact_oracle_matches_independent_enumeration (test_v11.UpgradeTests.test_exact_oracle_matches_independent_enumeration) ... ok
+test_external_schema_and_archive (test_v11.UpgradeTests.test_external_schema_and_archive) ... ok
+test_heterogeneous_cost_and_permanent_outage (test_v11.UpgradeTests.test_heterogeneous_cost_and_permanent_outage) ... ok
+test_matched_random_and_reproducible (test_v11.UpgradeTests.test_matched_random_and_reproducible) ... ok
+test_new_baseline_shapes (test_v11.UpgradeTests.test_new_baseline_shapes) ... ok
+test_pairwise_loss_prefers_correct_order (test_v11.UpgradeTests.test_pairwise_loss_prefers_correct_order) ... ok
+test_unobserved_values_not_used_in_scores (test_v11.UpgradeTests.test_unobserved_values_not_used_in_scores) ... ok
+test_weighted_gain_and_mask (test_v11.UpgradeTests.test_weighted_gain_and_mask) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.695s
+
+OK

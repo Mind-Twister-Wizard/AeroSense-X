@@ -1,0 +1,468 @@
+AeroSense-X v1.1 | final cuda | 2.6.0+cu124
+Reusing original local data: [workstation path redacted]
+STAGE 1/3: seed 17, frozen forecasting model and offline policy training
+  utility targets 1/43
+  utility targets 11/43
+  utility targets 21/43
+  utility targets 31/43
+  utility targets 41/43
+  utility targets 1/11
+  utility targets 11/11
+  full seed 17: epoch 1/15, val 0.19609
+  full seed 17: epoch 2/15, val 0.19623
+  full seed 17: epoch 3/15, val 0.19672
+  full seed 17: epoch 4/15, val 0.19736
+  full seed 17: epoch 5/15, val 0.19719
+  full seed 17: epoch 6/15, val 0.19695
+  full seed 17: epoch 7/15, val 0.19869
+  full seed 17: epoch 8/15, val 0.19907
+  full seed 17: epoch 9/15, val 0.19909
+  full seed 17: epoch 10/15, val 0.20094
+  full seed 17: epoch 11/15, val 0.20065
+  full seed 17: epoch 12/15, val 0.20004
+  full seed 17: epoch 13/15, val 0.20060
+  full seed 17: epoch 14/15, val 0.20121
+  full seed 17: epoch 15/15, val 0.20297
+  no_rank seed 17: epoch 1/15, val 0.19631
+  no_rank seed 17: epoch 2/15, val 0.19614
+  no_rank seed 17: epoch 3/15, val 0.19610
+  no_rank seed 17: epoch 4/15, val 0.19606
+  no_rank seed 17: epoch 5/15, val 0.19624
+  no_rank seed 17: epoch 6/15, val 0.19600
+  no_rank seed 17: epoch 7/15, val 0.19624
+  no_rank seed 17: epoch 8/15, val 0.19594
+  no_rank seed 17: epoch 9/15, val 0.19629
+  no_rank seed 17: epoch 10/15, val 0.19578
+  no_rank seed 17: epoch 11/15, val 0.19613
+  no_rank seed 17: epoch 12/15, val 0.19639
+  no_rank seed 17: epoch 13/15, val 0.19551
+  no_rank seed 17: epoch 14/15, val 0.19590
+  no_rank seed 17: epoch 15/15, val 0.19594
+  no_context seed 17: epoch 1/15, val 0.19614
+  no_context seed 17: epoch 2/15, val 0.19629
+  no_context seed 17: epoch 3/15, val 0.19699
+  no_context seed 17: epoch 4/15, val 0.19777
+  no_context seed 17: epoch 5/15, val 0.19733
+  no_context seed 17: epoch 6/15, val 0.19751
+  no_context seed 17: epoch 7/15, val 0.19856
+  no_context seed 17: epoch 8/15, val 0.19866
+  no_context seed 17: epoch 9/15, val 0.19879
+  no_context seed 17: epoch 10/15, val 0.20014
+  no_context seed 17: epoch 11/15, val 0.20108
+  no_context seed 17: epoch 12/15, val 0.19995
+  no_context seed 17: epoch 13/15, val 0.20049
+  no_context seed 17: epoch 14/15, val 0.20045
+  no_context seed 17: epoch 15/15, val 0.20326
+  no_sequential seed 17: epoch 1/15, val 0.19645
+  no_sequential seed 17: epoch 2/15, val 0.19636
+  no_sequential seed 17: epoch 3/15, val 0.19665
+  no_sequential seed 17: epoch 4/15, val 0.19622
+  no_sequential seed 17: epoch 5/15, val 0.19724
+  no_sequential seed 17: epoch 6/15, val 0.19816
+  no_sequential seed 17: epoch 7/15, val 0.19807
+  no_sequential seed 17: epoch 8/15, val 0.19710
+  no_sequential seed 17: epoch 9/15, val 0.19697
+  no_sequential seed 17: epoch 10/15, val 0.19721
+  no_sequential seed 17: epoch 11/15, val 0.19865
+  no_sequential seed 17: epoch 12/15, val 0.19787
+  no_sequential seed 17: epoch 13/15, val 0.19763
+  no_sequential seed 17: epoch 14/15, val 0.19884
+  no_sequential seed 17: epoch 15/15, val 0.19873
+  peak_long seed 17: epoch 1/15, val 0.19735
+  peak_long seed 17: epoch 2/15, val 0.19780
+  peak_long seed 17: epoch 3/15, val 0.19862
+  peak_long seed 17: epoch 4/15, val 0.19950
+  peak_long seed 17: epoch 5/15, val 0.19799
+  peak_long seed 17: epoch 6/15, val 0.19930
+  peak_long seed 17: epoch 7/15, val 0.20010
+  peak_long seed 17: epoch 8/15, val 0.20200
+  peak_long seed 17: epoch 9/15, val 0.20147
+  peak_long seed 17: epoch 10/15, val 0.20101
+  peak_long seed 17: epoch 11/15, val 0.20222
+  peak_long seed 17: epoch 12/15, val 0.20263
+  peak_long seed 17: epoch 13/15, val 0.20154
+  peak_long seed 17: epoch 14/15, val 0.20180
+  peak_long seed 17: epoch 15/15, val 0.20326
+  DiffusionGRU-custom seed 17 epoch 1/18: validation MAE 36.137
+  DiffusionGRU-custom seed 17 epoch 2/18: validation MAE 34.135
+  DiffusionGRU-custom seed 17 epoch 3/18: validation MAE 32.944
+  DiffusionGRU-custom seed 17 epoch 4/18: validation MAE 32.323
+  DiffusionGRU-custom seed 17 epoch 5/18: validation MAE 31.555
+  DiffusionGRU-custom seed 17 epoch 6/18: validation MAE 32.091
+  DiffusionGRU-custom seed 17 epoch 7/18: validation MAE 30.987
+  DiffusionGRU-custom seed 17 epoch 8/18: validation MAE 31.263
+  DiffusionGRU-custom seed 17 epoch 9/18: validation MAE 31.031
+  DiffusionGRU-custom seed 17 epoch 10/18: validation MAE 31.342
+  DiffusionGRU-custom seed 17 epoch 11/18: validation MAE 30.740
+  DiffusionGRU-custom seed 17 epoch 12/18: validation MAE 31.026
+  DiffusionGRU-custom seed 17 epoch 13/18: validation MAE 30.893
+  DiffusionGRU-custom seed 17 epoch 14/18: validation MAE 33.300
+  DiffusionGRU-custom seed 17 epoch 15/18: validation MAE 31.995
+  DiffusionGRU-custom seed 17 epoch 16/18: validation MAE 31.513
+  STGCN-adapted seed 17 epoch 1/18: validation MAE 35.435
+  STGCN-adapted seed 17 epoch 2/18: validation MAE 33.188
+  STGCN-adapted seed 17 epoch 3/18: validation MAE 33.341
+  STGCN-adapted seed 17 epoch 4/18: validation MAE 33.056
+  STGCN-adapted seed 17 epoch 5/18: validation MAE 32.333
+  STGCN-adapted seed 17 epoch 6/18: validation MAE 32.850
+  STGCN-adapted seed 17 epoch 7/18: validation MAE 31.944
+  STGCN-adapted seed 17 epoch 8/18: validation MAE 31.716
+  STGCN-adapted seed 17 epoch 9/18: validation MAE 31.369
+  STGCN-adapted seed 17 epoch 10/18: validation MAE 31.439
+  STGCN-adapted seed 17 epoch 11/18: validation MAE 31.139
+  STGCN-adapted seed 17 epoch 12/18: validation MAE 32.290
+  STGCN-adapted seed 17 epoch 13/18: validation MAE 31.315
+  STGCN-adapted seed 17 epoch 14/18: validation MAE 32.702
+  STGCN-adapted seed 17 epoch 15/18: validation MAE 32.286
+  STGCN-adapted seed 17 epoch 16/18: validation MAE 32.406
+STAGE 1/3: seed 42, frozen forecasting model and offline policy training
+  utility targets 1/43
+  utility targets 11/43
+  utility targets 21/43
+  utility targets 31/43
+  utility targets 41/43
+  utility targets 1/11
+  utility targets 11/11
+  full seed 42: epoch 1/15, val 0.17903
+  full seed 42: epoch 2/15, val 0.17959
+  full seed 42: epoch 3/15, val 0.17944
+  full seed 42: epoch 4/15, val 0.17902
+  full seed 42: epoch 5/15, val 0.17952
+  full seed 42: epoch 6/15, val 0.18001
+  full seed 42: epoch 7/15, val 0.18060
+  full seed 42: epoch 8/15, val 0.18303
+  full seed 42: epoch 9/15, val 0.18280
+  full seed 42: epoch 10/15, val 0.18414
+  full seed 42: epoch 11/15, val 0.18748
+  full seed 42: epoch 12/15, val 0.18595
+  full seed 42: epoch 13/15, val 0.19032
+  full seed 42: epoch 14/15, val 0.18611
+  full seed 42: epoch 15/15, val 0.18872
+  no_rank seed 42: epoch 1/15, val 0.17842
+  no_rank seed 42: epoch 2/15, val 0.17843
+  no_rank seed 42: epoch 3/15, val 0.17880
+  no_rank seed 42: epoch 4/15, val 0.17851
+  no_rank seed 42: epoch 5/15, val 0.17876
+  no_rank seed 42: epoch 6/15, val 0.17854
+  no_rank seed 42: epoch 7/15, val 0.17863
+  no_rank seed 42: epoch 8/15, val 0.17835
+  no_rank seed 42: epoch 9/15, val 0.17825
+  no_rank seed 42: epoch 10/15, val 0.17816
+  no_rank seed 42: epoch 11/15, val 0.17794
+  no_rank seed 42: epoch 12/15, val 0.17883
+  no_rank seed 42: epoch 13/15, val 0.17872
+  no_rank seed 42: epoch 14/15, val 0.17888
+  no_rank seed 42: epoch 15/15, val 0.18048
+  no_context seed 42: epoch 1/15, val 0.17912
+  no_context seed 42: epoch 2/15, val 0.17977
+  no_context seed 42: epoch 3/15, val 0.17961
+  no_context seed 42: epoch 4/15, val 0.17903
+  no_context seed 42: epoch 5/15, val 0.18018
+  no_context seed 42: epoch 6/15, val 0.18074
+  no_context seed 42: epoch 7/15, val 0.18134
+  no_context seed 42: epoch 8/15, val 0.18265
+  no_context seed 42: epoch 9/15, val 0.18199
+  no_context seed 42: epoch 10/15, val 0.18370
+  no_context seed 42: epoch 11/15, val 0.18796
+  no_context seed 42: epoch 12/15, val 0.18656
+  no_context seed 42: epoch 13/15, val 0.19143
+  no_context seed 42: epoch 14/15, val 0.18599
+  no_context seed 42: epoch 15/15, val 0.18735
+  no_sequential seed 42: epoch 1/15, val 0.17888
+  no_sequential seed 42: epoch 2/15, val 0.17915
+  no_sequential seed 42: epoch 3/15, val 0.17906
+  no_sequential seed 42: epoch 4/15, val 0.17921
+  no_sequential seed 42: epoch 5/15, val 0.17859
+  no_sequential seed 42: epoch 6/15, val 0.18101
+  no_sequential seed 42: epoch 7/15, val 0.18112
+  no_sequential seed 42: epoch 8/15, val 0.17964
+  no_sequential seed 42: epoch 9/15, val 0.18169
+  no_sequential seed 42: epoch 10/15, val 0.18096
+  no_sequential seed 42: epoch 11/15, val 0.18232
+  no_sequential seed 42: epoch 12/15, val 0.17993
+  no_sequential seed 42: epoch 13/15, val 0.18385
+  no_sequential seed 42: epoch 14/15, val 0.18553
+  no_sequential seed 42: epoch 15/15, val 0.18407
+  peak_long seed 42: epoch 1/15, val 0.17882
+  peak_long seed 42: epoch 2/15, val 0.17932
+  peak_long seed 42: epoch 3/15, val 0.17899
+  peak_long seed 42: epoch 4/15, val 0.17940
+  peak_long seed 42: epoch 5/15, val 0.17990
+  peak_long seed 42: epoch 6/15, val 0.18254
+  peak_long seed 42: epoch 7/15, val 0.18203
+  peak_long seed 42: epoch 8/15, val 0.18194
+  peak_long seed 42: epoch 9/15, val 0.18254
+  peak_long seed 42: epoch 10/15, val 0.18467
+  peak_long seed 42: epoch 11/15, val 0.18705
+  peak_long seed 42: epoch 12/15, val 0.18663
+  peak_long seed 42: epoch 13/15, val 0.19005
+  peak_long seed 42: epoch 14/15, val 0.18707
+  peak_long seed 42: epoch 15/15, val 0.19001
+  DiffusionGRU-custom seed 42 epoch 1/18: validation MAE 35.792
+  DiffusionGRU-custom seed 42 epoch 2/18: validation MAE 34.579
+  DiffusionGRU-custom seed 42 epoch 3/18: validation MAE 32.989
+  DiffusionGRU-custom seed 42 epoch 4/18: validation MAE 32.316
+  DiffusionGRU-custom seed 42 epoch 5/18: validation MAE 31.916
+  DiffusionGRU-custom seed 42 epoch 6/18: validation MAE 31.501
+  DiffusionGRU-custom seed 42 epoch 7/18: validation MAE 31.309
+  DiffusionGRU-custom seed 42 epoch 8/18: validation MAE 31.147
+  DiffusionGRU-custom seed 42 epoch 9/18: validation MAE 31.639
+  DiffusionGRU-custom seed 42 epoch 10/18: validation MAE 30.876
+  DiffusionGRU-custom seed 42 epoch 11/18: validation MAE 31.027
+  DiffusionGRU-custom seed 42 epoch 12/18: validation MAE 30.848
+  DiffusionGRU-custom seed 42 epoch 13/18: validation MAE 31.198
+  DiffusionGRU-custom seed 42 epoch 14/18: validation MAE 30.447
+  DiffusionGRU-custom seed 42 epoch 15/18: validation MAE 31.235
+  DiffusionGRU-custom seed 42 epoch 16/18: validation MAE 32.189
+  DiffusionGRU-custom seed 42 epoch 17/18: validation MAE 31.205
+  DiffusionGRU-custom seed 42 epoch 18/18: validation MAE 30.461
+  STGCN-adapted seed 42 epoch 1/18: validation MAE 35.216
+  STGCN-adapted seed 42 epoch 2/18: validation MAE 34.376
+  STGCN-adapted seed 42 epoch 3/18: validation MAE 34.025
+  STGCN-adapted seed 42 epoch 4/18: validation MAE 32.222
+  STGCN-adapted seed 42 epoch 5/18: validation MAE 32.158
+  STGCN-adapted seed 42 epoch 6/18: validation MAE 31.467
+  STGCN-adapted seed 42 epoch 7/18: validation MAE 31.627
+  STGCN-adapted seed 42 epoch 8/18: validation MAE 31.487
+  STGCN-adapted seed 42 epoch 9/18: validation MAE 33.129
+  STGCN-adapted seed 42 epoch 10/18: validation MAE 31.672
+  STGCN-adapted seed 42 epoch 11/18: validation MAE 32.611
+STAGE 1/3: seed 73, frozen forecasting model and offline policy training
+  utility targets 1/43
+  utility targets 11/43
+  utility targets 21/43
+  utility targets 31/43
+  utility targets 41/43
+  utility targets 1/11
+  utility targets 11/11
+  full seed 73: epoch 1/15, val 0.19111
+  full seed 73: epoch 2/15, val 0.18925
+  full seed 73: epoch 3/15, val 0.18905
+  full seed 73: epoch 4/15, val 0.18973
+  full seed 73: epoch 5/15, val 0.19282
+  full seed 73: epoch 6/15, val 0.19106
+  full seed 73: epoch 7/15, val 0.19344
+  full seed 73: epoch 8/15, val 0.19461
+  full seed 73: epoch 9/15, val 0.19247
+  full seed 73: epoch 10/15, val 0.19446
+  full seed 73: epoch 11/15, val 0.19349
+  full seed 73: epoch 12/15, val 0.19663
+  full seed 73: epoch 13/15, val 0.19717
+  full seed 73: epoch 14/15, val 0.19769
+  full seed 73: epoch 15/15, val 0.19926
+  no_rank seed 73: epoch 1/15, val 0.19061
+  no_rank seed 73: epoch 2/15, val 0.19029
+  no_rank seed 73: epoch 3/15, val 0.18999
+  no_rank seed 73: epoch 4/15, val 0.19048
+  no_rank seed 73: epoch 5/15, val 0.19022
+  no_rank seed 73: epoch 6/15, val 0.19059
+  no_rank seed 73: epoch 7/15, val 0.18997
+  no_rank seed 73: epoch 8/15, val 0.19045
+  no_rank seed 73: epoch 9/15, val 0.19034
+  no_rank seed 73: epoch 10/15, val 0.19081
+  no_rank seed 73: epoch 11/15, val 0.19094
+  no_rank seed 73: epoch 12/15, val 0.19054
+  no_rank seed 73: epoch 13/15, val 0.19103
+  no_rank seed 73: epoch 14/15, val 0.19046
+  no_rank seed 73: epoch 15/15, val 0.19236
+  no_context seed 73: epoch 1/15, val 0.19121
+  no_context seed 73: epoch 2/15, val 0.18909
+  no_context seed 73: epoch 3/15, val 0.18911
+  no_context seed 73: epoch 4/15, val 0.18958
+  no_context seed 73: epoch 5/15, val 0.19179
+  no_context seed 73: epoch 6/15, val 0.19176
+  no_context seed 73: epoch 7/15, val 0.19298
+  no_context seed 73: epoch 8/15, val 0.19588
+  no_context seed 73: epoch 9/15, val 0.19233
+  no_context seed 73: epoch 10/15, val 0.19527
+  no_context seed 73: epoch 11/15, val 0.19388
+  no_context seed 73: epoch 12/15, val 0.19859
+  no_context seed 73: epoch 13/15, val 0.19832
+  no_context seed 73: epoch 14/15, val 0.19987
+  no_context seed 73: epoch 15/15, val 0.20078
+  no_sequential seed 73: epoch 1/15, val 0.19077
+  no_sequential seed 73: epoch 2/15, val 0.19038
+  no_sequential seed 73: epoch 3/15, val 0.18969
+  no_sequential seed 73: epoch 4/15, val 0.19003
+  no_sequential seed 73: epoch 5/15, val 0.19189
+  no_sequential seed 73: epoch 6/15, val 0.18954
+  no_sequential seed 73: epoch 7/15, val 0.18990
+  no_sequential seed 73: epoch 8/15, val 0.19114
+  no_sequential seed 73: epoch 9/15, val 0.19093
+  no_sequential seed 73: epoch 10/15, val 0.19110
+  no_sequential seed 73: epoch 11/15, val 0.19275
+  no_sequential seed 73: epoch 12/15, val 0.19160
+  no_sequential seed 73: epoch 13/15, val 0.19293
+  no_sequential seed 73: epoch 14/15, val 0.19149
+  no_sequential seed 73: epoch 15/15, val 0.19239
+  peak_long seed 73: epoch 1/15, val 0.19086
+  peak_long seed 73: epoch 2/15, val 0.18999
+  peak_long seed 73: epoch 3/15, val 0.18951
+  peak_long seed 73: epoch 4/15, val 0.19102
+  peak_long seed 73: epoch 5/15, val 0.19270
+  peak_long seed 73: epoch 6/15, val 0.19226
+  peak_long seed 73: epoch 7/15, val 0.19272
+  peak_long seed 73: epoch 8/15, val 0.19611
+  peak_long seed 73: epoch 9/15, val 0.19317
+  peak_long seed 73: epoch 10/15, val 0.19682
+  peak_long seed 73: epoch 11/15, val 0.19602
+  peak_long seed 73: epoch 12/15, val 0.19758
+  peak_long seed 73: epoch 13/15, val 0.20071
+  peak_long seed 73: epoch 14/15, val 0.19917
+  peak_long seed 73: epoch 15/15, val 0.19987
+  DiffusionGRU-custom seed 73 epoch 1/18: validation MAE 36.397
+  DiffusionGRU-custom seed 73 epoch 2/18: validation MAE 34.003
+  DiffusionGRU-custom seed 73 epoch 3/18: validation MAE 33.365
+  DiffusionGRU-custom seed 73 epoch 4/18: validation MAE 32.291
+  DiffusionGRU-custom seed 73 epoch 5/18: validation MAE 31.964
+  DiffusionGRU-custom seed 73 epoch 6/18: validation MAE 32.721
+  DiffusionGRU-custom seed 73 epoch 7/18: validation MAE 31.278
+  DiffusionGRU-custom seed 73 epoch 8/18: validation MAE 31.008
+  DiffusionGRU-custom seed 73 epoch 9/18: validation MAE 31.368
+  DiffusionGRU-custom seed 73 epoch 10/18: validation MAE 30.894
+  DiffusionGRU-custom seed 73 epoch 11/18: validation MAE 31.470
+  DiffusionGRU-custom seed 73 epoch 12/18: validation MAE 31.051
+  DiffusionGRU-custom seed 73 epoch 13/18: validation MAE 31.044
+  DiffusionGRU-custom seed 73 epoch 14/18: validation MAE 31.394
+  DiffusionGRU-custom seed 73 epoch 15/18: validation MAE 31.277
+  STGCN-adapted seed 73 epoch 1/18: validation MAE 35.351
+  STGCN-adapted seed 73 epoch 2/18: validation MAE 34.147
+  STGCN-adapted seed 73 epoch 3/18: validation MAE 34.088
+  STGCN-adapted seed 73 epoch 4/18: validation MAE 31.957
+  STGCN-adapted seed 73 epoch 5/18: validation MAE 33.086
+  STGCN-adapted seed 73 epoch 6/18: validation MAE 33.710
+  STGCN-adapted seed 73 epoch 7/18: validation MAE 31.730
+  STGCN-adapted seed 73 epoch 8/18: validation MAE 31.105
+  STGCN-adapted seed 73 epoch 9/18: validation MAE 32.280
+  STGCN-adapted seed 73 epoch 10/18: validation MAE 31.868
+  STGCN-adapted seed 73 epoch 11/18: validation MAE 32.541
+  STGCN-adapted seed 73 epoch 12/18: validation MAE 32.820
+  STGCN-adapted seed 73 epoch 13/18: validation MAE 33.108
+STAGE 2/3: seed 17, Beijing retrospective diagnostic
+  Beijing_diagnostic seed=17: ('station', 0.3, 2, 'unit') (6974 windows; 19 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('random', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=17: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('block', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=17: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('mixed', 0.5, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=17: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=17: ('station', 0.15, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=17: ('station', 0.15, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.15, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.15, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 0, 'unit') (6974 windows; 1 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 1, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 4, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.5, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=17: ('station', 0.5, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.5, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.5, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.7, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=17: ('station', 0.7, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.7, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.7, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=17: ('station', 0.5, 3, 'heterogeneous') (1800 windows; 16 policies)
+  Beijing_diagnostic seed=17: ('station', 0.3, 2, 'unit') (256 windows; 20 policies)
+STAGE 2/3: seed 42, Beijing retrospective diagnostic
+  Beijing_diagnostic seed=42: ('station', 0.3, 2, 'unit') (6974 windows; 19 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('random', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=42: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('block', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=42: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('mixed', 0.5, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=42: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=42: ('station', 0.15, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=42: ('station', 0.15, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.15, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.15, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 0, 'unit') (6974 windows; 1 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 1, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 4, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.5, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=42: ('station', 0.5, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.5, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.5, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.7, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=42: ('station', 0.7, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.7, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.7, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=42: ('station', 0.5, 3, 'heterogeneous') (1800 windows; 16 policies)
+  Beijing_diagnostic seed=42: ('station', 0.3, 2, 'unit') (256 windows; 20 policies)
+STAGE 2/3: seed 73, Beijing retrospective diagnostic
+  Beijing_diagnostic seed=73: ('station', 0.3, 2, 'unit') (6974 windows; 19 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 2, 'unit') (6974 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('random', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=73: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('random', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('block', 0.3, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=73: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('block', 0.3, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('mixed', 0.5, 2, 'unit') (1800 windows; 19 policies)
+  Beijing_diagnostic seed=73: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('mixed', 0.5, 2, 'unit') (1800 windows; 2 policies)
+  Beijing_diagnostic seed=73: ('station', 0.15, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=73: ('station', 0.15, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.15, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.15, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 0, 'unit') (6974 windows; 1 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 1, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 4, 'unit') (6974 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.5, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=73: ('station', 0.5, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.5, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.5, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.7, 0, 'unit') (1800 windows; 1 policies)
+  Beijing_diagnostic seed=73: ('station', 0.7, 1, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.7, 2, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.7, 4, 'unit') (1800 windows; 7 policies)
+  Beijing_diagnostic seed=73: ('station', 0.5, 3, 'heterogeneous') (1800 windows; 16 policies)
+  Beijing_diagnostic seed=73: ('station', 0.3, 2, 'unit') (256 windows; 20 policies)
+STAGE 3/3: external geographically independent zero-shot validation
+  external_Chengdu seed=17: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=17: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=17: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=42: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=42: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=42: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=73: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=73: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Chengdu seed=73: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=17: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=17: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=17: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=42: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=42: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=42: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=73: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=73: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Guangzhou seed=73: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=17: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=17: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=17: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=42: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=42: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=42: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=73: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=73: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shanghai seed=73: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=17: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=17: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=17: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=42: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=42: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=42: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=73: ('station', 0.67, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=73: ('random', 0.3, 1, 'unit') (1500 windows; 15 policies)
+  external_Shenyang seed=73: ('block', 0.3, 1, 'unit') (1500 windows; 15 policies)
+COMPLETE: outputs/v11_final/report.html
